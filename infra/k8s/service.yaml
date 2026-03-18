@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: loving-golick-8ccdd21f3b-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: loving-golick-8ccdd21f3b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
